@@ -3,3 +3,6 @@
 - **#1** [closed] (analyse, run `01a282bc-dfe1-7574-8188-d4d126ce4cdb`): Analyse requirements for Contract check shop (1.0.0)
   - Commit: `b4694b293438ee2815ac8cded63a40d70ccb9fb9`
   - URL: https://github.com/robel-delivery-bot/contract-check-shop-prod-15715151-01a282bc-dfe/issues/1
+- **#2** [closed] (plan, run `01a282bc-dfe1-7574-8188-d4d126ce4cdb`): Plan deterministic engine & safety checks (1.0.0)
+  - Commit: `f433e39542d45d88cafb3f9bd2b5631b9ae1d158`
+  - URL: https://github.com/robel-delivery-bot/contract-check-shop-prod-15715151-01a282bc-dfe/issues/2

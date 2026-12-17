@@ -9,3 +9,6 @@
 - **#3** [closed] (implement, run `01a282bc-dfe1-7574-8188-d4d126ce4cdb`): Implement Contract check shop domain engine (1.0.0)
   - Commit: `c7003a76ae16b90a77a8553b155b2cea60cf2204`
   - URL: https://github.com/robel-delivery-bot/contract-check-shop-prod-15715151-01a282bc-dfe/issues/3
+- **#4** [closed] (analyse, run `01a282bc-dfe1-7574-8188-d4d126ce4cdb`): Analyse requirements for Contract check shop (1.1.0)
+  - Commit: `4f39c25113bfaab02e2dbf519660d51893af9d68`
+  - URL: https://github.com/robel-delivery-bot/contract-check-shop-prod-15715151-01a282bc-dfe/issues/4

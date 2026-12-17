@@ -34,5 +34,17 @@
     "created_at": "2026-12-17T06:43:11.489727+00:00",
     "closed_at": "2026-12-17T06:43:14.718847+00:00",
     "commit_sha": "c7003a76ae16b90a77a8553b155b2cea60cf2204"
+  },
+  {
+    "issue_number": 4,
+    "title": "Analyse requirements for Contract check shop (1.1.0)",
+    "body": "Synthesize mold (1 rules) and 16 tool schemas.",
+    "stage": "analyse",
+    "run_id": "01a282bc-dfe1-7574-8188-d4d126ce4cdb",
+    "status": "closed",
+    "url": "https://github.com/robel-delivery-bot/contract-check-shop-prod-15715151-01a282bc-dfe/issues/4",
+    "created_at": "2026-12-17T06:46:41.873876+00:00",
+    "closed_at": "2026-12-17T06:46:42.429875+00:00",
+    "commit_sha": "4f39c25113bfaab02e2dbf519660d51893af9d68"
   }
 ]

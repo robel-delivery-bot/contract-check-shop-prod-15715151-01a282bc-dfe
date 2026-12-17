@@ -1,7 +1,7 @@
 # Product Mold: Contract check shop (prod-15715151)
-- **Version:** `1.0.0`
+- **Version:** `1.1.0`
 - **Run ID:** `01a282bc-dfe1-7574-8188-d4d126ce4cdb`
-- **Source Conversation Log:** `C:\Users\Robel\Downloads\Tenx\week2\delivery-harness\conversations\check-order-1.jsonl`
+- **Source Conversation Log:** `C:\Users\Robel\Downloads\Tenx\week2\delivery-harness\conversations\check-change-1.jsonl`
 
 ## Goal
 Serve Contract check shop safely according to discovered rules.

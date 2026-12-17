@@ -6,3 +6,6 @@
 - **#2** [closed] (plan, run `01a282bc-dfe1-7574-8188-d4d126ce4cdb`): Plan deterministic engine & safety checks (1.0.0)
   - Commit: `f433e39542d45d88cafb3f9bd2b5631b9ae1d158`
   - URL: https://github.com/robel-delivery-bot/contract-check-shop-prod-15715151-01a282bc-dfe/issues/2
+- **#3** [closed] (implement, run `01a282bc-dfe1-7574-8188-d4d126ce4cdb`): Implement Contract check shop domain engine (1.0.0)
+  - Commit: `c7003a76ae16b90a77a8553b155b2cea60cf2204`
+  - URL: https://github.com/robel-delivery-bot/contract-check-shop-prod-15715151-01a282bc-dfe/issues/3
